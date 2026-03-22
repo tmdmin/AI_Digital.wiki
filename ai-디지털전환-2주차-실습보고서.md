@@ -139,7 +139,7 @@ print(sum(range(1, 11)))
 출근길, 핸들을 잡을 필요 없는 **자율주행 셔틀** 안에서 AI와 오늘 업무 우선순위를 논의합니다. 언어 장벽은 사라진 지 오래라, 해외 지사와의 화상 회의는 실시간 통역 AI 덕분에 모국어처럼 편안합니다. 퇴근 후엔 AI가 내 취향을 완벽히 파악해 생성한 맞춤형 음악과 영화를 즐기며 하루를 마무리합니다.
 
 ## 4. 멀티모달 (이미지 분석)
-
+![alt](https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2019%2F08%2Fbest-coffee-latte-cafe-seoul-blue-bottle-fritz-rabout-momento-brewers-dukes-2019-1-1.jpg?q=75&w=800&cbr=1&fit=max)
 **ChatGPT :**
 사진에는 따뜻한 분위기의 커피 한 잔이 보입니다.
 하얀 도자기 컵에 담긴 라떼 위에는 우유 거품으로 만든 하트 모양의 라떼아트가 정교하게 그려져 있습니다. 컵은 같은 색의 받침 접시 위에 놓여 있고, 전체적으로 깔끔하고 아늑한 카페 분위기를 느끼게 합니다.
