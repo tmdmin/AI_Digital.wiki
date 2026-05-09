@@ -14,8 +14,6 @@
 
 ## 실습 2: Adobe Firefly생성 옵션 조정
 
-생성 옵션 조정
-
 오목눈이 한 마리 생성 후, 배경을 푸르게 수정
 
 <img width="256" height="256" alt="Firefly_Gemini Flash_오목눈이 한 마리가 날고 있는 모습을 그려줘_정사각형(1-1), 다큐, 따뜻한 색조 784566" src="https://github.com/user-attachments/assets/98174b19-5a1b-4d02-882d-0f2907fc27b4" />
