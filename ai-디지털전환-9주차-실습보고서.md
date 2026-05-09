@@ -12,7 +12,7 @@
 <img width="256" height="256" alt="_8de398b7-7a7e-4630-9800-708f695b47be" src="https://github.com/user-attachments/assets/33c214c3-f25e-436a-b781-03050d00432b" />
 <img width="256" height="256" alt="_ec16be10-2c7a-4b57-a2e3-c6868dab9296" src="https://github.com/user-attachments/assets/0be54f66-8fc7-45b9-810c-43ddfa3a5c38" />
 
-## 실습 2: Adobe Firefly생성 옵션 조정
+## 실습 2: Adobe Firefly 생성 옵션 조정
 
 오목눈이 한 마리 생성 후, 배경을 푸르게 수정
 
